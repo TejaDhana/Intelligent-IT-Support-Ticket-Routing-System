@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>321250fd4f641210f1bba92723ce0b5f</documentkey>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="oauth_2_0_credentials">
+    <oauth_2_0_credentials action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Omni-Experience Standard Feature Set">53b1b0e79761011018b2fa98c253afcc</application>
+        <applies_to>all</applies_to>
+        <authentication_key/>
+        <authentication_protocol/>
+        <classification>oauth_2_0</classification>
+        <context_name/>
+        <integration_type>personal</integration_type>
+        <mid_list/>
+        <name>Sidebar - Slack User Token Credentials</name>
+        <oauth_entity_profile display_value="Sidebar Slack OAuth User Token default_profile">d4b290314fa41210f1bba92723ce0b54</oauth_entity_profile>
+        <order>100</order>
+        <password/>
+        <privacy_key/>
+        <privacy_protocol/>
+        <ssh_certificate/>
+        <ssh_passphrase/>
+        <ssh_private_key/>
+        <sys_class_name>oauth_2_0_credentials</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-09-10 09:07:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>321250fd4f641210f1bba92723ce0b5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-09-10 09:07:11</sys_updated_on>
+        <tag/>
+        <type>oauth_2_0</type>
+        <use_context>false</use_context>
+        <user_name/>
+    </oauth_2_0_credentials>
+</record_update>
+]]></payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-09 09:08:04</sys_created_on>
+        <sys_id>14afdfcc833d3210545b53d6feaad33f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sidebar - Slack User Token Credentials</sys_name>
+        <sys_package display_value="Intelligent IT Support Ticket Routing System" source="x_1882242_intell_0">4eb85780833d3210545b53d6feaad3e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Intelligent IT Support Ticket Routing System">4eb85780833d3210545b53d6feaad3e2</sys_scope>
+        <sys_update_name>sys_metadata_link_14afdfcc833d3210545b53d6feaad33f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-09 09:08:04</sys_updated_on>
+        <tablename>discovery_credentials</tablename>
+    </sys_metadata_link>
+</record_update>
